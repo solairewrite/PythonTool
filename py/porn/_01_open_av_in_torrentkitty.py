@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-11-05
-# Description   : 打开包含番号的txt文件,打开TorrentKitty网页,搜索所有番号,已下载的不再下载
+# Date: 2022-11-05
+# Desc: 按番号批量开 TorrentKitty 搜索页
 
 import os
 from colorama import init, Fore

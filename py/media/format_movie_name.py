@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2023-03-25
-# Description   : 
+# Date: 2023-03-25
+# Desc: 剧集名改成 剧名 Sxx Exx
 
 import os
 from colorama import init, Fore

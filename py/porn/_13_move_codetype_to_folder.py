@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2023-05-20
-# Description   : 将指定系列的番号移到一个文件夹下
+# Date: 2023-05-20
+# Desc: 指定系列番号归到一个文件夹
 
 import os
 from colorama import init, Fore

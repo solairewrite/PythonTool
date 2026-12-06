@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-07-29
-# Description   : 格式化文件夹内porn视频的文件名,已忽略文件夹
+# Date: 2022-07-29
+# Desc: 规范番号文件名：清前后缀、补连字符、转大写
 
 import os
 from colorama import init, Fore

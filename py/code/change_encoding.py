@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-05-11
-# Description   : 修改目录下所有文件的编码
+# Date: 2020-05-11
+# Desc: 批量转换目录下文件的编码
 import os
 import sys
 from colorama import init, Fore

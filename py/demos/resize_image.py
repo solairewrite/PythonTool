@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-04-19
-# Description   : 更改图片格式,尺寸,PIL需要安装pillow模块
+# Date: 2020-04-19
+# Desc: 改图片格式/尺寸（需 pillow）
 from PIL import Image
 
 path = 'D:\\0_Download\\游戏.png'

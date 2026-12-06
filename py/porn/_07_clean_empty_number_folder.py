@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2023-07-23
-# Description   : 删除1-100文件夹中的空文件夹
+# Date: 2023-07-23
+# Desc: 清理 1~100 号文件夹里的空文件夹
 
 import os
 from colorama import init, Fore

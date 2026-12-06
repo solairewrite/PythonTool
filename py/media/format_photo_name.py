@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2025-05-25
-# Description   : 将照片自动命名的难以阅读的名字,格式化为日期+时间
+# Date: 2025-05-25
+# Desc: 照片名改成 IMG 日期 时间
 
 import os
 from colorama import init, Fore

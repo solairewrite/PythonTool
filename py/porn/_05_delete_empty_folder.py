@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2023-05-07
-# Description   : 删除下载后,视频已经移除文件夹的空文件夹
+# Date: 2023-05-07
+# Desc: 删除视频已移走的空文件夹
 
 import os
 from colorama import init, Fore

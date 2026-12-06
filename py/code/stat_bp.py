@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-10-23
-# Description   : 统计UE4蓝图,打印层级结构,将原项目与自己的项目进行比对
+# Date: 2020-10-23
+# Desc: 统计蓝图并对比两个项目的 Content
 import os
 from colorama import init, Fore
 

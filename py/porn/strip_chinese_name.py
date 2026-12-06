@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-09-18
-# Description   : 
+# Date: 2022-09-18
+# Desc: 去掉文件名里的中文
 
 import os
 from colorama import init, Fore

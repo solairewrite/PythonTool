@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-07-01
-# Description   : 统计代码行数
+# Date: 2020-07-01
+# Desc: 统计代码行数并排序
 from colorama import init, Fore
 import os
 import chardet

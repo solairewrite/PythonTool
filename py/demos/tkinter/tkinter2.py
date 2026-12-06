@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-04-19
-# Description   : 窗体程序
+# Date: 2020-04-19
+# Desc: tk 列表/单选框/滑动条/复选框
 # Listbox(列表),Radiobutton(单选框),Scale(滑动条),Checkbutton(复选框)
 import tkinter as tk
 

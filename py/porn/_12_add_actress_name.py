@@ -1,3 +1,5 @@
+# Date: 2023-04-30
+# Desc: 给视频文件名补上指定女优名
 import os
 from colorama import init, Fore
 from _00_porn_tool import is_video_fullname, porn_root_folder, current_folder

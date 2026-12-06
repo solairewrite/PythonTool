@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-09-14
-# Description   : 文件选择框
+# Date: 2020-09-14
+# Desc: tk 文件选择框
 import tkinter as tk
 import tkinter.filedialog as tkfile
 

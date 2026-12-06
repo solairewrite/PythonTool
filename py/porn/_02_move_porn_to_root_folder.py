@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-07-29
-# Description   : 将一个文件夹下的,所有子文件夹内的porn移动到根目录,忽略迅雷正在下载的视频
+# Date: 2022-07-29
+# Desc: 子文件夹视频移到根目录，跳过下载中
 
 import os
 from colorama import init, Fore

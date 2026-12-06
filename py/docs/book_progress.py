@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-09-04
-# Description   : 读书进度
+# Date: 2020-09-04
+# Desc: 按行数算读书进度
 path = 'F:\\Learn\\Notes\\书籍\\京华烟云.txt'
 current_line = 12768
 

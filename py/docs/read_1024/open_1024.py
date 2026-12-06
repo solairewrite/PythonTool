@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-08-03
-# Description   : 打开1024链接
+# Date: 2022-08-03
+# Desc: 批量开 1024 链接（类型/索引/关键字）
 from enum import Enum
 from read_1024 import Read1024, PornType
 

@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-06-06
-# Description   : 获取Log中的error,warning和自定义信息.写入新的log文件
+# Date: 2022-06-06
+# Desc: 从 UE 日志提取 error/warning
 import chardet
 import re
 from colorama import init, Fore

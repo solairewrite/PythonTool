@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2019-12-07
-# Description   : 命令行参数解析
+# Date: 2019-12-07
+# Desc: 命令行参数解析示例
 import argparse
 
 bcmd = False

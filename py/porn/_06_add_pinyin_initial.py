@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2023-09-27
-# Description   : 女优文件夹名添加首字母
+# Date: 2023-09-27
+# Desc: 女优文件夹名加拼音首字母
 
 import os
 from colorama import init, Fore

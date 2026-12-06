@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2024-06-28
-# Description   : 统计UE图片
+# Date: 2024-06-28
+# Desc: 统计 UE 照片各模块的分配情况
 
 import os
 from colorama import init, Fore

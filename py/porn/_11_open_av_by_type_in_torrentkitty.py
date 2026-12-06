@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2024-02-17
-# Description   : 搜索特性类型的AV番号,打开TorrentKitty网页,已下载的不再下载
+# Date: 2024-02-17
+# Desc: 按系列前缀批量搜索番号
 
 import os
 from colorama import init, Fore

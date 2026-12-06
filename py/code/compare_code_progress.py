@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-07-19
-# Description   : 检查代码完成进度,对比源项目和自己的项目
+# Date: 2020-07-19
+# Desc: 对比源项目与自己项目的完成度
 import os
 from enum import Enum
 from colorama import init, Fore

@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2023-11-19
-# Description   : 删除AV.txt中下载好的番号
+# Date: 2023-11-19
+# Desc: 从 AV.txt 删掉已下载的番号
 
 import os
 from colorama import init, Fore

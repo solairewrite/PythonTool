@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-08-09
-# Description   : 将动画的名字重命名为它所在的文件夹的名字
+# Date: 2022-08-09
+# Desc: 动画名改成所在文件夹名
 # E:\Porn\anim 01\HAC2145 虚假的寝取 02\HAC2145.MP4
 # E:\Porn\anim 01\HAC2145 虚假的寝取 02.MP4
 

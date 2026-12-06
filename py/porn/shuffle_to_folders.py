@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-07-04
-# Description   : 读取文件夹内的所有文件,随机重新分配到子文件夹中
+# Date: 2020-07-04
+# Desc: 文件随机重新分到子文件夹
 
 import os
 from colorama import init, Fore

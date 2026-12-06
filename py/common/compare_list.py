@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-07-08
-# Description   : 比较数组a,b
+# Date: 2020-07-08
+# Desc: 对比两个列表，输出共有/独有
 from colorama import init, Fore
 
 

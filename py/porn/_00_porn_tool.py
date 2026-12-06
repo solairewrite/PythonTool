@@ -1,18 +1,17 @@
-# Author        : jizhixin
-# Date          : 2022-11-05
-# Description   : 使用的porn工具
+# Date: 2022-11-05
+# Desc: porn 流水线公用配置：根目录/番号正则/女优表
 
 import os
 from colorama import init, Fore
 import re
 
 # porn_root_folder = 'F:\\Porn'
-porn_root_folder = 'E:\\Porn2'
+porn_root_folder = 'F:\\Porn'
 porn_root_folders = [
     'F:\\Porn',
     'E:\\Porn2',
 ]
-current_folder = '36'
+current_folder = '22'
 av_txt = 'C:\\Users\\jizhixin\\Desktop\\AV.txt'
 
 test_folder = os.path.join(porn_root_folder, '2')

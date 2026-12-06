@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-04-16
-# Description   : 打印进度条
+# Date: 2020-04-16
+# Desc: 控制台进度条
 import time
 
 

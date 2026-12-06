@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-10-01
-# Description   : 将欧美porn从文件夹移至根目录,对于文件夹内命名Scene 01的,命名为文件夹名+01
+# Date: 2022-10-01
+# Desc: 欧美片移到根目录并按文件夹名改名
 
 import os
 from colorama import init, Fore

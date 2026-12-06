@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2019-12-06
-# Description   : 创建.py的.bat执行文件
+# Date: 2019-12-06
+# Desc: 为 py 脚本生成配套 bat
 import os
 from colorama import init, Fore
 

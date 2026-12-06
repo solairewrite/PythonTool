@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2025-06-06
-# Description   : 一些备份代码,已经没用了,一般是one time thing,删了可惜
+# Date: 2025-06-06
+# Desc: 从 git 暂存区读 .Build.cs 列表（已弃用）
 
 import os
 from colorama import init, Fore

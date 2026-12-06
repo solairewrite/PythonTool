@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-04-18
-# Description   : 窗体程序
+# Date: 2020-04-18
+# Desc: tk 标签/按钮/输入框/定时器
 # TK(窗口),Label,Button,定时器,Entry(单行输入框),Text(多行输入框)
 import tkinter as tk
 import time

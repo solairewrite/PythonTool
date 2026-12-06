@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2020-04-19
-# Description   : 窗体程序
+# Date: 2020-04-19
+# Desc: tk 画布/菜单/容器/三种布局
 # Canvas(画布可以绘制图片,直线,圆,矩形),Menu,Frame,messagebox
 # pack布局,grid布局,place指定位置
 import tkinter as tk

@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2022-11-06
-# Description   : 统计各种porn
+# Date: 2022-11-06
+# Desc: 统计各女优/类型的数量
 
 import os
 from colorama import init, Fore

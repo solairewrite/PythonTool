@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2024-08-04
-# Description   : 自动化生成Lua代码
+# Date: 2024-08-04
+# Desc: 生成材质/Overlay 的 Lua 代码
 
 import os
 from colorama import init, Fore

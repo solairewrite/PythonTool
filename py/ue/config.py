@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2025-06-06
-# Description   : ue工具的配置
+# Date: 2025-06-06
+# Desc: 禁变量优化的引擎模块清单
 
 # 禁止变量优化的引擎module
 disable_optimize_module_list = [

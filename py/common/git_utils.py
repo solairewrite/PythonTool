@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2025-06-06
-# Description   : git工具函数
+# Date: 2025-06-06
+# Desc: 读仓库已暂存未提交的文件
 
 import os
 from colorama import init, Fore

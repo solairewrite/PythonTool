@@ -1,6 +1,5 @@
-# Author        : Zhixin.Ji
-# Date          : 2019-12-06
-# Description   : 记录os的路径函数
+# Date: 2019-12-06
+# Desc: os.path 各函数说明
 import os
 # __file__              当前模块路径路径
 # sys.argv[0]           执行文件路径

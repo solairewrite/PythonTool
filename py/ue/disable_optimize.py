@@ -1,6 +1,5 @@
-# Author        : jizhixin
-# Date          : 2025-06-06
-# Description   : 修改引擎指定模块的.build.cs文件,禁止变量优化
+# Date: 2025-06-06
+# Desc: 批量关掉引擎模块的变量优化
 
 import os
 from colorama import init, Fore
