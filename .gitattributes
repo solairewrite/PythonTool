@@ -1,0 +1,9 @@
+# 换行符统一：文本文件用 LF，Windows 批处理必须 CRLF
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.toml text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf

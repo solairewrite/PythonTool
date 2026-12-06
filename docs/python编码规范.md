@@ -98,7 +98,8 @@ if __name__ == '__main__':
 | 行宽 | ≤ 120 字符（IDE 默认右边距） |
 | 行尾 | 不留空格 |
 | 文件尾 | 单个换行 |
-| 换行符 | CRLF（仓库 `core.autocrlf=true`） |
+| 编码 | UTF-8，无 BOM |
+| 换行符 | LF（`.gitattributes` 固定 `*.py eol=lf`；`.bat` 保持 CRLF，否则 cmd 解析异常） |
 | 括号内换行 | 不手排，交给格式化器认可的写法（参数多时每行一个并加尾逗号） |
 
 ## 7. 命名
@@ -157,6 +158,12 @@ PyCharm 路径：Settings → Editor → File and Code Templates → Files → P
 
 ```powershell
 py -3 -m compileall -q py archive
+```
+
+顺便查换行符和 BOM（应输出空列表）：
+
+```powershell
+py -3 -c "import pathlib as p; bad=[str(f) for f in p.Path('.').rglob('*.py') if b'\r' in f.read_bytes() or f.read_bytes().startswith(b'\xef\xbb\xbf')]; print(bad)"
 ```
 
 再挑一个改过的文件按一次 Ctrl+K+D；若还产生 diff，说明规则有漏项，补进本文档。
