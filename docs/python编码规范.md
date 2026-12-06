@@ -163,7 +163,7 @@ py -3 -m compileall -q py archive
 顺便查换行符和 BOM（应输出空列表）：
 
 ```powershell
-py -3 -c "import pathlib as p; bad=[str(f) for f in p.Path('.').rglob('*.py') if b'\r' in f.read_bytes() or f.read_bytes().startswith(b'\xef\xbb\xbf')]; print(bad)"
+py -3 -c "import pathlib as p; fs=[f for d in ('py','archive') for f in p.Path(d).rglob('*.py')]; print([str(f) for f in fs if b'\r' in f.read_bytes() or f.read_bytes().startswith(b'\xef\xbb\xbf')])"
 ```
 
 再挑一个改过的文件按一次 Ctrl+K+D；若还产生 diff，说明规则有漏项，补进本文档。
