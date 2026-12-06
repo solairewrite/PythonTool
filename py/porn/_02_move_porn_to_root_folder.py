@@ -2,16 +2,18 @@
 # Desc: 子文件夹视频移到根目录，跳过下载中
 
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import is_video_fullpath, not_video_types, porn_root_folder, current_folder
 
-# -------------------- 运行前设置的变量 -----------------------
+# ------------------------------ 配置 ------------------------------
 # 要读取的根目录
 folder = os.path.join(porn_root_folder, current_folder)
 b_only_see_no_modify = 0
 b_delete_none_video = 0
 
-# -------------------- 缓存变量 -----------------------
+# ------------------------------ 状态 ------------------------------
 # 根目录下的所有文件
 files = list()
 # 所有文件类型,[类型:文件数量]

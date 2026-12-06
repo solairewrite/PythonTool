@@ -2,10 +2,13 @@
 # Desc: 批量关掉引擎模块的变量优化
 
 import os
+
 from colorama import init, Fore
-from config import disable_optimize_module_list
 import chardet
 
+from config import disable_optimize_module_list
+
+# ------------------------------ 配置 ------------------------------
 # 是否修改引擎源码
 b_modify = 1
 engine_folder = 'G:\\UnrealEngine\\UE5.6\\UnrealEngine'

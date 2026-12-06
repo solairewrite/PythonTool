@@ -2,7 +2,9 @@
 # Desc: 统计各女优/类型的数量
 
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import av_actress_names, change_names, porn_root_folder
 
 
@@ -162,8 +164,7 @@ def get_subfolders():
                     pass
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
     # for i in range(11, 29):
     #     sub_folder = os.path.join(porn_root_folder, str(i))
     #     if os.path.isdir(sub_folder):
@@ -176,3 +177,8 @@ if __name__ == '__main__':
     # get_all_japanese_porns(True)
     # print_old_names()
     get_subfolders()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

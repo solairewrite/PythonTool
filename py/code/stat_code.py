@@ -1,11 +1,12 @@
 # Date: 2020-07-01
 # Desc: 统计代码行数并排序
-from colorama import init, Fore
+
 import os
-import chardet
 import time
 
-# ------------------------ 运行前设置的变量 ------------------------
+from colorama import init, Fore
+import chardet
+
 path_list: list[str] = [
     # r'D:\UEProject\DreamParadise\Content\Script\Nagisa',
     # r'G:\UnrealEngine\UE5.6\UnrealEngine\Engine\Plugins\Chooser\Source\Chooser',
@@ -14,6 +15,7 @@ path_list: list[str] = [
     r'G:\UnrealEngine\UE5.7\UnrealEngine\Engine\Plugins\Experimental\Mover\Source\Mover',
 ]
 
+# ------------------------------ 配置 ------------------------------
 # 要统计的文件类型
 filetypes = [
     '.h',
@@ -25,7 +27,7 @@ filetypes = [
 # 是否打印所有文件类型
 b_print_all_file_types = True
 
-# --------------------- 全局变量 --------------------------
+# ------------------------------ 状态 ------------------------------
 all_file_types = list()
 
 
@@ -148,8 +150,7 @@ def print_stat_info():
             print(Fore.CYAN + '{} : {}'.format(item.ljust(10), range_dict[item]))
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
     print(Fore.YELLOW + '开始统计...')
     start_time = time.time()
 
@@ -162,3 +163,8 @@ if __name__ == '__main__':
     print()
     # 格式化输出,打印保留2位小数
     print(Fore.GREEN + '程序运行时间: {:.1f}s'.format(program_run_time))
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

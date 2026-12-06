@@ -2,9 +2,11 @@
 # Desc: porn 流水线公用配置：根目录/番号正则/女优表
 
 import os
-from colorama import init, Fore
 import re
 
+from colorama import init, Fore
+
+# ------------------------------ 配置 ------------------------------
 # porn_root_folder = 'F:\\Porn'
 porn_root_folder = 'F:\\Porn'
 porn_root_folders = [
@@ -193,6 +195,10 @@ def get_all_folder_codetype_path(codetype):
     return paths
 
 
+def main():
+    get_all_folder_porn_number()
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    get_all_folder_porn_number()
+    main()

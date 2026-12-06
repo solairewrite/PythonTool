@@ -2,18 +2,20 @@
 # Desc: 按番号从 AV.txt 抓女优名写回文件名
 
 import os
+import re
+
 from colorama import init, Fore
 import chardet
-import re
 from zhconv import convert
+
 from _00_porn_tool import porn_pattern, porn_root_folder, current_folder, av_txt, video_types
 
-# -------------------- 运行前设置的变量 -----------------------
+# ------------------------------ 配置 ------------------------------
 path = folder = os.path.join(porn_root_folder, current_folder)
 filepath_with_actress = av_txt
 only_see_no_modify = 0
 
-# -------------------- 缓存变量 -----------------------
+# ------------------------------ 状态 ------------------------------
 files = list()
 actress_names = list()
 change_num = 0

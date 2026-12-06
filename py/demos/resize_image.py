@@ -1,7 +1,10 @@
 # Date: 2020-04-19
 # Desc: 改图片格式/尺寸（需 pillow）
+
+from colorama import init, Fore
 from PIL import Image
 
+# ------------------------------ 配置 ------------------------------
 path = 'D:\\0_Download\\游戏.png'
 new_size = (192, 192)
 
@@ -31,7 +34,12 @@ def png_new_size(size):
     new_img.save(tpath)
 
 
-if __name__ == '__main__':
+def main():
     png_to_ico()
     png_to_jpg()
     png_new_size(new_size)
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

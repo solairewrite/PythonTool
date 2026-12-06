@@ -2,18 +2,20 @@
 # Desc: 删除视频已移走的空文件夹
 
 import os
-from colorama import init, Fore
-from _00_porn_tool import porn_root_folder, get_folder_porn_number, current_folder
 import shutil
 
-# -------------------- 运行前设置的变量 -----------------------
+from colorama import init, Fore
+
+from _00_porn_tool import porn_root_folder, get_folder_porn_number, current_folder
+
+# ------------------------------ 配置 ------------------------------
 # 要读取的根目录
 folder = os.path.join(porn_root_folder, current_folder)
 b_only_see_no_modify = 0
 # 小于此大小MB的文件夹才会被删除
 max_folder_size = 30
 
-# -------------------- 缓存变量 -----------------------
+# ------------------------------ 状态 ------------------------------
 porn_numbers = list()
 
 

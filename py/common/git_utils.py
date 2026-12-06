@@ -2,9 +2,11 @@
 # Desc: 读仓库已暂存未提交的文件
 
 import os
+
 from colorama import init, Fore
 from git import Repo
 
+# ------------------------------ 配置 ------------------------------
 test_folder = 'G:\\UnrealEngine\\UE5.5\\UnrealEngine'
 
 

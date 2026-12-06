@@ -1,14 +1,10 @@
 # Date: 2020-04-19
 # Desc: tk 列表/单选框/滑动条/复选框
 # Listbox(列表),Radiobutton(单选框),Scale(滑动条),Checkbutton(复选框)
+
 import tkinter as tk
 
-global window
-global single_select_var
-global single_select_label
-global scale_var
-global int1, int2
-global check_label
+from colorama import init, Fore
 
 
 def create_window():
@@ -106,10 +102,15 @@ def demo_checkbutton():
     c2.pack()
 
 
-if __name__ == '__main__':
+def main():
     create_window()
     demo_listbox()
     demo_radiobutton()
     demo_scale()
     demo_checkbutton()
     window.mainloop()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

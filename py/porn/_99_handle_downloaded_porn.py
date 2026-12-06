@@ -1,5 +1,8 @@
 # Date: 2025-03-04
 # Desc: 下载完成后一键处理
+
+from colorama import init, Fore
+
 # 1.移到根目录
 # 2.规范化番号名
 # 3.获取女优名

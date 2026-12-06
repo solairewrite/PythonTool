@@ -1,20 +1,23 @@
 # Date: 2020-05-11
 # Desc: 批量转换目录下文件的编码
+
 import os
 import sys
+
 from colorama import init, Fore
 import chardet
 
-# 以脚本所在目录为基准运行时, 把 py/ 加入搜索路径(跨目录 import)
+# 跨目录导入兜底：把 py/ 加入搜索路径，必须在下面的 import 之前执行
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
 from common.print_percent import PrintPercent
 
-# ----------------------运行前需要设置的变量---------------------
+
+# ------------------------------ 配置 ------------------------------
 # 文件夹
 folder = 'E:\\Learn\\GASDoc'
 # 要修改编码的文件类型
 file_types = ['.cpp', '.h', '.c', '.cs', '.txt', '.md']
-# file_types = ['.txt']
 # 忽略文件夹
 ignore_folders = ['.git', '.vs', 'x64', 'Debug']
 # 是否仅显示文件编码,不进行转换
@@ -22,7 +25,7 @@ bOnlyShow = False
 # 新的编码
 new_encoding = 'utf-8'
 
-# ----------------------全局(临时)变量---------------------------
+# ------------------------------ 状态 ------------------------------
 # 所有文件列表
 filelist = list()
 # 所有文件后缀
@@ -111,10 +114,14 @@ def change_all_encodings():
     print('修改编码完成')
 
 
-if __name__ == '__main__':
-    init()
+def main():
     get_all_files()
     if bOnlyShow:
         show_encoding()
     else:
         change_all_encodings()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

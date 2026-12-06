@@ -2,8 +2,10 @@
 # Desc: 生成材质/Overlay 的 Lua 代码
 
 import os
+
 from colorama import init, Fore
 
+# ------------------------------ 配置 ------------------------------
 material_slots = {
     'Head': 2,
     'Torso': 1,

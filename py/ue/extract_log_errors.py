@@ -1,12 +1,14 @@
 # Date: 2022-06-06
 # Desc: 从 UE 日志提取 error/warning
-import chardet
+
 import re
-from colorama import init, Fore
 from string import digits
 
-# --------------------运行前需要设置的变量--------------------
+import chardet
+from colorama import init, Fore
 
+
+# ------------------------------ 配置 ------------------------------
 # 要读取的log路径
 log_path = 'E:\\WorkRelease\\ProjectFR\\Saved\\Logs\\ProjectFR.log'
 # 提取警告后,写入新log的文件夹
@@ -16,7 +18,7 @@ keywords = [
     'commandline',
 ]
 
-# --------------------全局变量--------------------
+# ------------------------------ 状态 ------------------------------
 all_line_list = list()  # 所有的log行
 my_log_list = list()  # 自定义筛选的信息
 error_line_list = list()  # 错误信息
@@ -107,8 +109,7 @@ def write_no_duplicate_log():
     print(Fore.GREEN + '新log写入: {}'.format(tpath))
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
     # 全部警告
     read_log()
     get_warn()
@@ -117,3 +118,8 @@ if __name__ == '__main__':
     # 去重警告
     set_no_duplicate_logs()
     write_no_duplicate_log()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

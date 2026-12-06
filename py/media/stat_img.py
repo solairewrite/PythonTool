@@ -2,11 +2,14 @@
 # Desc: 统计 UE 照片各模块的分配情况
 
 import os
+
 from colorama import init, Fore
 
+# ------------------------------ 配置 ------------------------------
 root_folder = 'D:\\UE照片'
 all_subfolder_name = '_全部照片'
 
+# ------------------------------ 状态 ------------------------------
 all_imgs = list()
 module_imgs = list()
 

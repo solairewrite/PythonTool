@@ -2,9 +2,13 @@
 # Desc: tk 画布/菜单/容器/三种布局
 # Canvas(画布可以绘制图片,直线,圆,矩形),Menu,Frame,messagebox
 # pack布局,grid布局,place指定位置
+
 import tkinter as tk
 import tkinter.messagebox as mb
 
+from colorama import init, Fore
+
+# ------------------------------ 状态 ------------------------------
 window = tk.Tk()
 photo = tk.PhotoImage(file='../../../Resource/丝袜.png')
 
@@ -109,7 +113,7 @@ def demo_place():
         .place(x=70, y=30, anchor='nw')
 
 
-if __name__ == '__main__':
+def main():
     init_window()
     # demo_canvas()
     # demo_menu()
@@ -119,3 +123,8 @@ if __name__ == '__main__':
     # demo_grid()
     demo_place()
     window.mainloop()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

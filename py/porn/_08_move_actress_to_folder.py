@@ -2,9 +2,12 @@
 # Desc: 同一女优的片子归到一个文件夹
 
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import porn_root_folder, get_all_folder_actress_path
 
+# ------------------------------ 配置 ------------------------------
 finish_actress_names = [
     '吉高宁宁', '桥本有菜', '有坂深雪', '楪可怜', '樱空桃', '凉森铃梦', '藤森里穗', '白石茉莉奈', '神宫寺奈绪',
     '美谷朱里',
@@ -57,6 +60,10 @@ def move_all_actresses():
         move_actress_to_folder(actress_name)
 
 
+def main():
+    move_all_actresses()
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    move_all_actresses()
+    main()

@@ -1,13 +1,14 @@
 # Date: 2020-04-18
 # Desc: tk 标签/按钮/输入框/定时器
 # TK(窗口),Label,Button,定时器,Entry(单行输入框),Text(多行输入框)
+
 import tkinter as tk
 import time
 
-global window
+from colorama import init, Fore
+
+# ------------------------------ 配置 ------------------------------
 bgcolor = '#C7EDCC'
-global strvar
-global entry  # 输入框
 
 
 def demo_window():
@@ -100,7 +101,7 @@ def demo_text():
     text.pack()
 
 
-if __name__ == '__main__':
+def main():
     demo_window()
     demo_label()
     demo_button()
@@ -108,3 +109,8 @@ if __name__ == '__main__':
     demo_entry()
     demo_text()
     window.mainloop()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

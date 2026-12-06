@@ -2,10 +2,12 @@
 # Desc: 欧美片移到根目录并按文件夹名改名
 
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import video_types, porn_root_folder
 
-# -------------------- 运行前设置的变量 -----------------------
+# ------------------------------ 配置 ------------------------------
 # 要读取的根目录
 folder = path = folder = os.path.join(porn_root_folder, 'USA 08')
 b_only_print_no_change = 0
@@ -63,6 +65,10 @@ def read_folder(infolder):
                 change_porn_path(sub1_path, new_path)
 
 
+def main():
+    read_folder(folder)
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    read_folder(folder)
+    main()

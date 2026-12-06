@@ -1,6 +1,6 @@
 # Python
 用Python3做了一些便利的小工具  
-脚本清单见 [目录.md](目录.md)
+脚本清单见 [目录.md](目录.md)，代码风格见 [docs/python编码规范.md](docs/python编码规范.md)
 
 ## 目录结构
 ```

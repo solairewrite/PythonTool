@@ -1,5 +1,7 @@
 # Date: 2020-09-14
 # Desc: tk 文件选择框
+
+from colorama import init, Fore
 import tkinter as tk
 import tkinter.filedialog as tkfile
 
@@ -28,4 +30,5 @@ def main():
 
 
 if __name__ == '__main__':
+    init(autoreset=True)
     main()

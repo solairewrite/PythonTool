@@ -1,11 +1,13 @@
 # Date: 2022-08-03
 # Desc: 爬 1024 列表页并按类型统计
-import requests
-from bs4 import BeautifulSoup  # 解析html
+
 import re
 import webbrowser
-from colorama import init, Fore
 from enum import Enum
+
+import requests
+from bs4 import BeautifulSoup  # 解析html
+from colorama import init, Fore
 
 
 class PornType(Enum):

@@ -2,12 +2,14 @@
 # Desc: 规范番号文件名：清前后缀、补连字符、转大写
 
 import os
-from colorama import init, Fore
 from enum import Enum
-from _00_porn_tool import redirect_av_actress_name, is_video_fullname, porn_root_folder, current_folder
+
+from colorama import init, Fore
 from zhconv import convert
 
-# -------------------- 运行前设置的变量 -----------------------
+from _00_porn_tool import redirect_av_actress_name, is_video_fullname, porn_root_folder, current_folder
+
+# ------------------------------ 配置 ------------------------------
 folder = os.path.join(porn_root_folder, current_folder)
 # folder = os.path.join(porn_root_folder, 'SM 01')
 only_see_no_modify = 0
@@ -47,7 +49,7 @@ delete_ends = [
     ' ▶免费看最新最热国产自拍_手机搜7M3.TOP', 'V', '_8K', 'UC', '_UNC',
 ]
 
-# -------------------- 缓存变量 -----------------------
+# ------------------------------ 状态 ------------------------------
 files = list()
 change_num = 0
 

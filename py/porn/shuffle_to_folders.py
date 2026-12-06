@@ -2,11 +2,13 @@
 # Desc: 文件随机重新分到子文件夹
 
 import os
-from colorama import init, Fore
 import random
+
+from colorama import init, Fore
+
 from _00_porn_tool import video_types, porn_root_folder
 
-# -------------------- 运行前设置的变量 -----------------------
+# ------------------------------ 配置 ------------------------------
 # 要读取的根目录
 path = porn_root_folder
 # 一个文件夹下最多有多少个文件
@@ -18,7 +20,7 @@ ignore_folders = [
     'anim 01'
 ]
 
-# -------------------- 全局变量 -----------------------
+# ------------------------------ 状态 ------------------------------
 # 根目录下的所有文件
 files = list()
 # 所有文件类型,[类型:文件数量]
@@ -164,8 +166,7 @@ def random_folder():
                 return
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
     read_folder(path, files)
     stat_file_types()
     stat_sub_folder()
@@ -177,3 +178,8 @@ if __name__ == '__main__':
         pass
         random_folder()
     print(Fore.YELLOW + '程序结束')
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

@@ -1,9 +1,11 @@
 # Date: 2020-10-23
 # Desc: 统计蓝图并对比两个项目的 Content
+
 import os
+
 from colorama import init, Fore
 
-# -------------配置变量-------------
+# ------------------------------ 配置 ------------------------------
 # 原项目的Content路径
 gas_doc_path = 'E:\\Learn\\GASDocumentation\\Content'
 source_content = gas_doc_path
@@ -22,7 +24,7 @@ b_only_print_miss = False
 # 写入log路径
 log_path = 'C:\\Users\\Administrator\\Desktop\\未完成的蓝图.log'
 
-# -------------全局变量-------------
+# ------------------------------ 状态 ------------------------------
 # 原项目所有的BP列表
 all_bps = []
 # 子文件夹-BP列表字典
@@ -151,8 +153,7 @@ def write_log():
     print(Fore.YELLOW + ' 统计结果保存到: ' + log_path)
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
 
     stat_bp(source_content, all_bps, bp_dict)
     stat_bp(my_content, my_bps, my_dict)
@@ -172,3 +173,8 @@ if __name__ == '__main__':
         print_files_level(todo_bps, True)
 
     write_log()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

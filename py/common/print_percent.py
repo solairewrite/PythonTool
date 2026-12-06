@@ -1,6 +1,9 @@
 # Date: 2020-04-16
 # Desc: 控制台进度条
+
 import time
+
+from colorama import init, Fore
 
 
 class PrintPercent:
@@ -17,9 +20,14 @@ class PrintPercent:
         print(per_str, end='', flush=True)
 
 
-if __name__ == '__main__':
+def main():
     t_max = 10
     for i in range(t_max):
         PrintPercent.print(i * 1.0 / t_max)
         time.sleep(0.1)
     PrintPercent.print(1.0)
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

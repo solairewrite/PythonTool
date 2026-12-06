@@ -1,9 +1,11 @@
 # Date: 2019-12-06
 # Desc: 为 py 脚本生成配套 bat
+
 import os
+
 from colorama import init, Fore
 
-# --------------------运行前需要设置的变量--------------------
+# ------------------------------ 配置 ------------------------------
 b_use_relative_path = True  # 是否使用相对路径
 bat_path = 'F:\\Learn\\Python\\bat'  # 不使用相对路径时,bat目录
 relative_path = '../../bat'  # bat文件夹相对于自身CreatePythonBat.py的路径
@@ -60,11 +62,15 @@ class CreatePythonBat:
             CreatePythonBat.create(b_relative_path, t_path, in_bat_folder)
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
 
     _bat_path = relative_path if b_use_relative_path else bat_path
     if b_folder:
         CreatePythonBat.create_all(True, py_folder, _bat_path)
     else:
         CreatePythonBat.create(True, py_path, _bat_path)
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

@@ -2,10 +2,13 @@
 # Desc: 从 AV.txt 删掉已下载的番号
 
 import os
+
 from colorama import init, Fore
 import chardet
+
 from _00_porn_tool import get_folder_porn_number, av_txt, porn_root_folder, get_porn_number, current_folder
 
+# ------------------------------ 配置 ------------------------------
 downloaded_folder = current_folder
 
 

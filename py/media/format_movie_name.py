@@ -2,9 +2,11 @@
 # Desc: 剧集名改成 剧名 Sxx Exx
 
 import os
-from colorama import init, Fore
 import re
 
+from colorama import init, Fore
+
+# ------------------------------ 配置 ------------------------------
 folder = 'E:\\Movie\\无耻家庭'
 movie_name = '无耻家庭'
 season_pattern = r'S\d{2}'
@@ -45,6 +47,10 @@ def read_folder(infolder):
                     os.rename(old_path, new_path)
 
 
+def main():
+    read_folder(folder)
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    read_folder(folder)
+    main()

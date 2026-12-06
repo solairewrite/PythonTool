@@ -2,7 +2,9 @@
 # Desc: 清理 1~100 号文件夹里的空文件夹
 
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import porn_root_folder
 
 
@@ -31,7 +33,11 @@ def rename_numeric_folder():
             os.rename(folder, new_folder)
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
     del_empty_folder()
     # rename_numeric_folder()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

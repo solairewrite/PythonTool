@@ -1,9 +1,13 @@
 # Date: 2023-04-30
 # Desc: 给视频文件名补上指定女优名
+
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import is_video_fullname, porn_root_folder, current_folder
 
+# ------------------------------ 配置 ------------------------------
 folder = os.path.join(porn_root_folder, current_folder)
 
 bModify = 1
@@ -30,6 +34,10 @@ def read_folder(inpath):
                     os.rename(sub_path, new_path)
 
 
+def main():
+    read_folder(folder)
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    read_folder(folder)
+    main()

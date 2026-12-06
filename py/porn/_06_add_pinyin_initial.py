@@ -2,10 +2,13 @@
 # Desc: 女优文件夹名加拼音首字母
 
 import os
+
 from colorama import init, Fore
 from xpinyin import Pinyin
+
 from _00_porn_tool import porn_root_folder
 
+# ------------------------------ 配置 ------------------------------
 b_only_see_no_modify = 1
 
 
@@ -54,9 +57,13 @@ def all_folder_format_old_name(root_folder):
                 os.rename(old_path, new_path)
 
 
-if __name__ == '__main__':
-    init(autoreset=True)
+def main():
     # all_folder_add_first_char(porn_root_folder)
     all_folder_format_old_name(porn_root_folder)
     # str_add_first_char('吉高宁宁')
     # str_format_old_name('_a爱弓凉')
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

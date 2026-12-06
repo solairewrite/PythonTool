@@ -2,8 +2,10 @@
 # Desc: 照片名改成 IMG 日期 时间
 
 import os
+
 from colorama import init, Fore
 
+# ------------------------------ 配置 ------------------------------
 folder = r'D:\UE照片\task graph'
 # 是否进行重名
 b_rename = 1

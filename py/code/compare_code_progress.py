@@ -1,16 +1,17 @@
 # Date: 2020-07-19
 # Desc: 对比源项目与自己项目的完成度
+
 import os
 from enum import Enum
+
 from colorama import init, Fore
 
-# ------------------ 运行前需要设置的变量 -------------------
+# ------------------------------ 配置 ------------------------------
 source_path = 'D:\\Game Design Learning\\UE4Shop\\ActionRPG\\Source'
 my_path = 'E:\\Learn\\ActionRPG\\Source'
 filetypes = ['.h', '.cpp', '.cs']
 
 
-# ------------------- 全局变量 ----------------------
 # 代码文件完成状态
 class CodeState(Enum):
     Not_Created = '未创建'
@@ -18,6 +19,7 @@ class CodeState(Enum):
     Finish = '完成'
 
 
+# ------------------------------ 状态 ------------------------------
 # 所有代码文件的完成状态字典
 code_state_dict = dict()
 # 未创建的代码文件
@@ -116,7 +118,11 @@ def print_info():
           .format(finish_num, finish_num / all_num))
 
 
-if __name__ == '__main__':
-    init()
+def main():
     get_code_propress()
     print_info()
+
+
+if __name__ == '__main__':
+    init(autoreset=True)
+    main()

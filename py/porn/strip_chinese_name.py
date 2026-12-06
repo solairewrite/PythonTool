@@ -2,9 +2,12 @@
 # Desc: 去掉文件名里的中文
 
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import porn_root_folder
 
+# ------------------------------ 配置 ------------------------------
 folder = os.path.join(porn_root_folder, '24')
 
 
@@ -29,6 +32,10 @@ def read_folder(inpath):
                 os.rename(sub_path, new_path)
 
 
+def main():
+    read_folder(folder)
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    read_folder(folder)
+    main()

@@ -2,9 +2,12 @@
 # Desc: 指定系列番号归到一个文件夹
 
 import os
+
 from colorama import init, Fore
+
 from _00_porn_tool import porn_root_folder, get_all_folder_codetype_path
 
+# ------------------------------ 配置 ------------------------------
 # 要处理的番号系列
 codetype = 'CMC'
 # 移到的新文件夹名前缀

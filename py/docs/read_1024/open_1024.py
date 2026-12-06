@@ -1,6 +1,10 @@
 # Date: 2022-08-03
 # Desc: 批量开 1024 链接（类型/索引/关键字）
+
 from enum import Enum
+
+from colorama import init, Fore
+
 from read_1024 import Read1024, PornType
 
 
@@ -12,7 +16,7 @@ class LinkMode(Enum):
     NOT_OPEN = '不打开'
 
 
-# --------------------运行前需要设置的参数--------------------
+# ------------------------------ 配置 ------------------------------
 # 网址,仅只支持1024
 url = 'https://a227h.xyz/pw/thread.php?fid=3'
 url = 'https://a227h.work/pw/thread.php?fid=3&page=3'
@@ -47,4 +51,5 @@ def main():
 
 
 if __name__ == '__main__':
+    init(autoreset=True)
     main()

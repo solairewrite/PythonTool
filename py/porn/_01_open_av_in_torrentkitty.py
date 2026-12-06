@@ -2,11 +2,14 @@
 # Desc: 按番号批量开 TorrentKitty 搜索页
 
 import os
-from colorama import init, Fore
-from _00_porn_tool import get_porn_number, get_all_folder_porn_number, av_txt
-import chardet
 import webbrowser
 
+from colorama import init, Fore
+import chardet
+
+from _00_porn_tool import get_porn_number, get_all_folder_porn_number, av_txt
+
+# ------------------------------ 配置 ------------------------------
 # torrent_kitty_url = 'https://torrentkitty.tv/search/'
 # torrent_kitty_url = 'https://www.torkitty.net/search/'
 torrent_kitty_url = 'https://torkitty.com/search/'
@@ -39,6 +42,10 @@ def open_av_links(txt_path):
                         webbrowser.open_new_tab(search_url)
 
 
+def main():
+    open_av_links(av_txt)
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    open_av_links(av_txt)
+    main()

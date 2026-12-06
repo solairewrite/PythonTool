@@ -2,11 +2,14 @@
 # Desc: 按系列前缀批量搜索番号
 
 import os
-from colorama import init, Fore
-from _00_porn_tool import get_all_folder_porn_number
-import chardet
 import webbrowser
 
+from colorama import init, Fore
+import chardet
+
+from _00_porn_tool import get_all_folder_porn_number
+
+# ------------------------------ 配置 ------------------------------
 torrent_kitty_url = 'https://www.torkitty.net/search/'
 
 # 2024-02-17 只搜到MISM-306
@@ -43,6 +46,10 @@ def open_av_links():
             webbrowser.open_new_tab(search_url)
 
 
+def main():
+    open_av_links()
+
+
 if __name__ == '__main__':
     init(autoreset=True)
-    open_av_links()
+    main()
