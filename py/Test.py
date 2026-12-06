@@ -2,8 +2,8 @@ import os
 from colorama import init, Fore
 from zhconv import convert
 
-folder = 'E:\\Movie\\老友记.全10季.Friends.1080p.NF.WEB-DL.DDP5.1.x264-DHTCLUB\\老友记.第十季.Friends.S10.1080p.NF.WEB-DL.DDP5.1.x264-DHTCLUB'
-new_foler = 'E:\\Movie\\老友记 S10'
+folder = 'E:\\Porn2\\23'
+new_foler = folder
 b_only_see_no_modify = 0
 
 
@@ -14,18 +14,15 @@ def doit():
         #     continue
         old_name: str = os.path.splitext(item)[0]
         old_type = os.path.splitext(item)[1]
-        # if old_type != '.ass' or old_name.endswith('.tc'):
-        #     continue
 
         old_path = os.path.join(folder, item)
         if os.path.isfile(old_path):
-            # episode = int(old_name.replace('[繁體中文] 進擊的巨人 第三季 ep ', ''))
-            episode += 1
-            if episode > 22:
-                continue
-            # index = episode - 1
-            numstr = episode < 10 and '0{}'.format(episode) or str(episode)
-            new_name = '老友记 S10 E{}'.format(numstr)
+
+            new_name = (old_name
+                        .replace('-PPV-', '-')
+                        .replace('PPV ', '')
+                        .replace('PPV-', '-')
+                        .replace('FC-2', 'FC2'))
             new_path = os.path.join(new_foler, new_name) + old_type
             print(old_path)
             print(Fore.YELLOW + new_path)

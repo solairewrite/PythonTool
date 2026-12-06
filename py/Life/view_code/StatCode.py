@@ -10,16 +10,18 @@ import time
 path_list: list[str] = [
     # r'D:\UEProject\DreamParadise\Content\Script\Nagisa',
     # r'G:\UnrealEngine\UE5.6\UnrealEngine\Engine\Plugins\Chooser\Source\Chooser',
-    r'G:\UnrealEngine\UE5.6\UnrealEngine\Engine\Plugins\Animation\BlendStack\Source\Runtime',
+    # r'G:\UnrealEngine\UE5.6\UnrealEngine\Engine\Plugins\Animation\BlendStack\Source\Runtime',
+    # r'G:\UEProjects\puerts_unreal_demo\Plugins\Puerts\Source\JsEnv'
+    r'G:\UnrealEngine\UE5.7\UnrealEngine\Engine\Plugins\Experimental\Mover\Source\Mover',
 ]
 
 # 要统计的文件类型
 filetypes = [
     '.h',
     '.cpp',
-    '.py',
-    '.cs',
-    '.lua',
+    # '.py',
+    # '.cs',
+    # '.lua',
 ]
 # 是否打印所有文件类型
 b_print_all_file_types = True

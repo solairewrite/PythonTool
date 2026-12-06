@@ -5,7 +5,7 @@
 import os
 from colorama import init, Fore
 
-folder = 'D:\\UE照片\\Anim 03 MotionMatching'
+folder = r'D:\UE照片\task graph'
 # 是否进行重名
 b_rename = 1
 picture_types = ['.jpg']
@@ -28,15 +28,19 @@ def format_name(name: str) -> str:
 
 def main():
     for item in os.listdir(folder):
-        finename, filetype = os.path.splitext(item)
+        filename, filetype = os.path.splitext(item)
+        # 忽略已重命名的照片
+        if filename.startswith('IMG '):
+            continue
         if filetype in picture_types:
-            new_name = format_name(finename)
+            new_name = format_name(filename)
             old_path = os.path.join(folder, item)
             new_path = os.path.join(folder, new_name + filetype)
             print(old_path)
             print(Fore.YELLOW + new_path)
             if b_rename:
-                os.rename(old_path, new_path)
+                if not os.path.isfile(new_path):
+                    os.rename(old_path, new_path)
 
 
 if __name__ == '__main__':

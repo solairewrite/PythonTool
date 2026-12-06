@@ -35,6 +35,7 @@ delete_starts = [
     '-ES', '@jnty60.app_', 'aavv39.xyz@', 'AAVV-39.XYZ@', 'WoXav.Com@', 'kfa55.com@',
     'r18ss.com@', 'r18ss.com-', 'TX4k.com-', 'kfa11.com@', 'aavv40.xyz@',
     '无码、无修正、UNCENSORED ', '2048.info@', '2048.INFO@', 'javbt.net_', 'dccdom.com@',
+    'DXXDOM.COM@', '[HD] ', 'DXXDOM.COM@', '4K-2.ME@', 'TWOJAV.COM@', '489155.COM@',
 ]
 
 delete_ends = [
@@ -43,7 +44,8 @@ delete_ends = [
     '_CH-nyap2p.com', '.SD', '(Uncensored Leaked)', '-uncensored-nyap2p.com',
     '-uncensored', '.HD', '_1080', '-C_GG5', 'C-U', '-U', '-u', '-nyap2p.com',
     'IPZZ-069-NYAP2P.COM', '_60FPS', '.H265', '-UC', '-720p-HEVC', '-720P-HEVC',
-    '-AI', 'CB', 'Z', '.FHD', '- UC', '_000^WM', '-1080P', '-1080p', 'J', 'S'
+    '-AI', 'CB', 'Z', '.FHD', '- UC', '_000^WM', '-1080P', '-1080p', 'J', 'S',
+    ' ▶免费看最新最热国产自拍_手机搜7M3.TOP', 'V', '_8K', 'UC', '_UNC',
 ]
 
 # -------------------- 缓存变量 -----------------------
@@ -81,8 +83,9 @@ def delete_end_str(instr):
     return instr
 
 
-def get_formatted_name(old_name):
+def get_formatted_name(old_name: str):
     # 删除开头和末尾的字符
+    old_name = old_name.strip()
     old_name = delete_start_str(old_name)
     old_name = delete_end_str(old_name)
 
