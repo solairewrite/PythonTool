@@ -2,7 +2,7 @@
 # Date          : 2022-08-03
 # Description   : 打开1024链接
 from enum import Enum
-from Life.read_1024.read_1024 import Read1024, PornType
+from read_1024 import Read1024, PornType
 
 
 class LinkMode(Enum):

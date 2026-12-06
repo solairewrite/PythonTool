@@ -1,6 +1,6 @@
 import os
 from colorama import init, Fore
-from py.Life.view_video._00_porn_tool import is_video_fullname, porn_root_folder, current_folder
+from _00_porn_tool import is_video_fullname, porn_root_folder, current_folder
 
 folder = os.path.join(porn_root_folder, current_folder)
 

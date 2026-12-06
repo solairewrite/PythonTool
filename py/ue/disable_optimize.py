@@ -4,7 +4,7 @@
 
 import os
 from colorama import init, Fore
-from ue_config import disable_optimize_module_list
+from config import disable_optimize_module_list
 import chardet
 
 # 是否修改引擎源码

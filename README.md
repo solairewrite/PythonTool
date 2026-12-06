@@ -1,30 +1,48 @@
 # Python
 用Python3做了一些便利的小工具  
+脚本清单见 [目录.md](目录.md)
+
+## 目录结构
+```
+py/common   跨脚本复用的库(进度条/列表对比/git读取)
+py/code     代码统计、编码转换
+py/media    照片、剧集文件名处理
+py/porn     视频目录处理流水线(日常主力)
+py/ue       UE相关(禁止优化/生成lua/日志提取)
+py/docs     读书进度、网页爬取
+py/demos    学习示例
+bin         双击入口(.bat)
+archive     归档的失效脚本
+```
 
 ## 命令
 + 查看python版本  
 `py -3 -V`  
 + 运行python  
-`py -3 fullpath.py`
+`cd` 到脚本所在目录, `py -3 文件名.py`  
+导入按"脚本所在目录"计算, 所以同级模块直接 `from _00_porn_tool import ...`
 + .bat 运行 .py  
 ```
 @echo off
-cmd /k py -3 F:\Learn\Python\py\CheckConfig.py
+cd /d "%~dp0..\py\porn"
+cmd /k py -3 _03_format_porn_name.py
 ```
+`%~dp0` = bat 自身所在目录, 双击位置无关
 + 安装包,镜像  
 py -3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple chardet
 + 更新pip  
 py -3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple --upgrade pip
 
 ## import module
-+ pycharm运行程序  
-资源管理器中,项目根目录右键,Mark Directory as: Sources Root  
-`from Work.Tools.Read_ini import ReadINI`  
-+ cmd运行程序  
-```
-import sys
-sys.path.append('F:\\Learn\\Python\\py')
-from Work.Tools.Read_ini import ReadINI
++ 同级模块  
+`from _00_porn_tool import porn_root_folder`  
+用 cmd 时先 `cd` 到脚本目录; 用 PyCharm 时把运行配置的 Working directory 设成脚本目录
++ 跨目录模块  
+在脚本顶部兜底, 不用改 Sources Root:  
+```python
+import os, sys
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from common.print_percent import PrintPercent
 ```
 
 ## 创建.exe文件

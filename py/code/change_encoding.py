@@ -2,9 +2,13 @@
 # Date          : 2020-05-11
 # Description   : 修改目录下所有文件的编码
 import os
+import sys
 from colorama import init, Fore
 import chardet
-from py.Tools.PrintPercent import PrintPercent
+
+# 以脚本所在目录为基准运行时, 把 py/ 加入搜索路径(跨目录 import)
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from common.print_percent import PrintPercent
 
 # ----------------------运行前需要设置的变量---------------------
 # 文件夹

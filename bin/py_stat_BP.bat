@@ -1,0 +1,3 @@
+@echo off
+cd /d "%~dp0..\py\code"
+cmd /k py -3 stat_bp.py
